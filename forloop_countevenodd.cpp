@@ -5,6 +5,12 @@ int main(){
     int ecount=0;
     int ocount=0;
     for(i=1;i<=20;i++){
-        if
+        if(i%2==0){
+            ecount+=1;
+        }
+        else{
+            ocount+=1;
+        }
     }
+    cout<< ocount,ecount;
 }
